@@ -11,7 +11,7 @@ import { ContactSection } from "../components/ContactSection.tsx";
 import { Footer } from "../components/Footer.tsx";
 import { Popup } from "../components/Popup.tsx";
 
-// ─── Popup ────────────────────────────────────────────────────────────────────
+// ─── Popup  ────────────────────────────────────────────────────────────────────
 
 // ─── Root ─────────────────────────────────────────────────────────────────────
 export default function SudevPortfolio() {
